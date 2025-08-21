@@ -14,4 +14,4 @@ if (edad > 18) {
 }
 
 //if abreviado
-if (edad > 18) console.log("eres mayor de edad Version 1")
+if (edad > 18) console.log("eres mayor de edad Version 3")
